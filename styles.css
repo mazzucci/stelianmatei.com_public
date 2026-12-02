@@ -89,4 +89,3 @@ article img, article video { max-width: 100%; height: auto; border-radius: 8px; 
 article figure { margin: 28px 0; }
 article figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 8px; }
 article pre { overflow-x: auto; padding: 14px 16px; background: var(--card); border: 1px solid var(--rule); border-radius: 8px; font-size: 0.88rem; }
-.card .shot img.mid { object-position: center; }
