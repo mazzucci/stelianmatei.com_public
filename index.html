@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Stelian Matei</title>
-  <meta name="description" content="Software engineer. Building Ebbfall, a browser real-time strategy game, with a team of AI agents.">
+  <meta name="description" content="Senior software engineer focused on applied AI: tools, apps and games, lately built with teams of AI agents.">
   <link rel="alternate" type="application/rss+xml" title="Stelian Matei: writing" href="/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,19 +20,51 @@
 
     <main>
       <h1>Hi, I'm Stelian.</h1>
-      <p class="lede">I'm a software engineer. Lately I've been building a game with a team of AI agents, to see how far one engineer can go with them.</p>
+      <p class="lede">I'm a senior software engineer focused on applied AI. I build tools, apps and games, lately with teams of AI agents, to find out how far one engineer can go.</p>
 
-      <p class="label">Project</p>
-      <a class="card" href="https://ebbfall.com/">
-        <h3>Ebbfall</h3>
-        <p>A free real-time strategy game in the classic base-building mold. Two peoples, a deterministic Rust simulation compiled to WebAssembly, solo against the computer or with friends from a link. It runs in the browser, on a phone too.</p>
-        <p class="meta">ebbfall.com</p>
-      </a>
+      <p class="label">Selected projects</p>
+
+      <div class="card">
+        <p class="tag">Chrome extension · local AI</p>
+        <h3><a href="https://github.com/mazzucci/local-ai-sidebar">Local AI Sidebar</a></h3>
+        <p>AI assistance that never leaves your browser. It chats with Chrome's built-in Gemini Nano, offline, and adds a local RAG system: import your PDFs and notes, and the small model answers from them. No account, and nothing leaves the device. Entered in the Google Chrome Built-in AI Challenge 2025.</p>
+        <p class="meta"><a href="https://chromewebstore.google.com/detail/local-ai-sidebar/oihcenhffgplemccnbaopcflipaiplmo">Chrome Web Store</a> · <a href="https://youtu.be/ILo-3HzNDAo">Demo video</a> · <a href="https://devpost.com/software/local-ai-sidebar-chrome-extension">The story on Devpost</a> · <a href="https://github.com/mazzucci/local-ai-sidebar">GitHub</a></p>
+      </div>
+
+      <div class="card">
+        <p class="tag">Game · built with AI agents</p>
+        <h3><a href="https://ebbfall.com/">Ebbfall</a></h3>
+        <p>A free real-time strategy game in the classic base-building mold, in the browser and on phones. It took about six weeks, with a team of AI agents doing the building and me setting the direction. The engine is deterministic Rust compiled to WebAssembly.</p>
+        <p class="meta"><a href="https://ebbfall.com/">Play</a> · <a href="https://github.com/mazzucci/ebbfall">GitHub</a></p>
+      </div>
+
+      <div class="card">
+        <p class="tag">Pattern for reliable agents</p>
+        <h3><a href="https://github.com/mazzucci/tool-as-guide">Tool-as-Guide</a></h3>
+        <p>A way to build auditable AI agents by separating workflow control from execution: the guide holds the steps, the model brings the judgment. Shown with a pizza-ordering assistant and a medical triage agent.</p>
+        <p class="meta"><a href="https://github.com/mazzucci/tool-as-guide">GitHub</a></p>
+      </div>
+
+      <div class="card">
+        <p class="tag">Claude Code plugin</p>
+        <h3><a href="https://github.com/mazzucci/whiteboard">Whiteboard</a></h3>
+        <p>While Claude explains, it draws Mermaid diagrams and sticky notes on a page in your browser, and you answer there or edit a diagram together.</p>
+        <p class="meta"><a href="https://github.com/mazzucci/whiteboard">GitHub</a></p>
+      </div>
+
+      <div class="card">
+        <p class="tag">Observability for coding agents</p>
+        <h3><a href="https://github.com/mazzucci/coding-agent-insights">coding-agent-insights</a></h3>
+        <p>Traces every Cursor and Claude Code session, including prompts, tool calls, edits and commands, into Phoenix, to search and replay.</p>
+        <p class="meta"><a href="https://github.com/mazzucci/coding-agent-insights">GitHub</a></p>
+      </div>
+
+      <p class="muted small">Other experiments: <a href="https://github.com/mazzucci/rcommander">rcommander</a> (a Rust file manager with terminal and browser UIs), <a href="https://github.com/mazzucci/search-esque">search-esque</a> (Elasticsearch-style queries over SQLite), <a href="https://github.com/mazzucci/oncall-shield">oncall-shield</a> (an Android helper for on-call pages).</p>
 
       <p class="label">Writing</p>
-      <a class="card" href="/blog/">
-        <h3>Notes on building with agents</h3>
-        <p>How Ebbfall was built: what the agents did, what I did, and what surprised me. Coming soon.</p>
+      <a class="card link" href="/blog/">
+        <h3>Notes on applied AI</h3>
+        <p>Building software with AI agents: what works, what doesn't, and what surprised me. The first post, on how Ebbfall was built, is coming soon.</p>
       </a>
 
       <p class="label">Elsewhere</p>
