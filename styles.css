@@ -71,6 +71,9 @@ a.card:hover { border-color: var(--accent); }
 .card .meta { font-size: 0.88rem; margin-top: 12px; }
 .card .meta a { color: var(--accent); }
 .small { font-size: 0.9rem; margin-top: 18px; }
+.card .shot { display: block; margin: -20px -22px 16px; border-bottom: 1px solid var(--rule); border-radius: 10px 10px 0 0; overflow: hidden; aspect-ratio: 16 / 9; max-width: none; background: var(--rule); }
+.card .shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; max-width: 100%; transition: transform 0.3s ease; }
+.card .shot:hover img { transform: scale(1.02); }
 
 ul.links { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 10px 24px; }
 
