@@ -1,21 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Stelian Matei - Under Construction</title>
-    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Stelian Matei</title>
+  <meta name="description" content="Software engineer. Building Ebbfall, a browser real-time strategy game, with a team of AI agents.">
+  <link rel="alternate" type="application/rss+xml" title="Stelian Matei: writing" href="/feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Newsreader:opsz,wght@6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-    <div class="container">
-        <h1>Stelian Matei</h1>
-        <p>This website is currently under construction. Please check back later!</p>
-        <p>In the meantime, you can connect with me on LinkedIn:</p>
-        <a href="https://www.linkedin.com/in/stelian-matei/" class="linkedin-link" target="_blank" rel="noopener noreferrer">
-            <i class="fab fa-linkedin"></i>Connect on LinkedIn
-        </a>
-    </div>
+  <div class="page">
+    <header class="site">
+      <a class="name" href="/">Stelian Matei</a>
+      <nav><a href="/" aria-current="page">Home</a><a href="/blog/">Writing</a></nav>
+    </header>
+
+    <main>
+      <h1>Hi, I'm Stelian.</h1>
+      <p class="lede">I'm a software engineer. Lately I've been building a game with a team of AI agents, to see how far one engineer can go with them.</p>
+
+      <p class="label">Project</p>
+      <a class="card" href="https://ebbfall.com/">
+        <h3>Ebbfall</h3>
+        <p>A free real-time strategy game in the classic base-building mold. Two peoples, a deterministic Rust simulation compiled to WebAssembly, solo against the computer or with friends from a link. It runs in the browser, on a phone too.</p>
+        <p class="meta">ebbfall.com</p>
+      </a>
+
+      <p class="label">Writing</p>
+      <a class="card" href="/blog/">
+        <h3>Notes on building with agents</h3>
+        <p>How Ebbfall was built: what the agents did, what I did, and what surprised me. Coming soon.</p>
+      </a>
+
+      <p class="label">Elsewhere</p>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/stelian-matei/" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/mazzucci" rel="noopener">GitHub</a></li>
+      </ul>
+    </main>
+
+    <footer class="site">© Stelian Matei · <a href="/feed.xml">RSS</a></footer>
+  </div>
 </body>
 </html>
